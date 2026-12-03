@@ -3,3 +3,7 @@ node_modules
 .DS_Store
 _MACOSX
 .env*.local
+
+**/*.swp
+**/bun.lock
+**/package.json
